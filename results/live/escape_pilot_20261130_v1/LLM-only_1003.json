@@ -1,0 +1,55 @@
+{
+  "experiment_id": "LLM-only_1003",
+  "scenario": "escape_room",
+  "method": "LLM-only",
+  "seed": 1003,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "model_seed_sent": false,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1000,
+  "prompt_version": "e456bc3b24518a9ecf4bdfba78bd5dd8b99c3a0ab92ae2c12596bfe2e1f03548",
+  "implementation": "paper_guided_reconstruction_v1",
+  "status": "completed",
+  "errors": [],
+  "pre": {
+    "state": {
+      "agreement": null
+    },
+    "history": [],
+    "errors": [],
+    "turns": 0,
+    "rounds": 0
+  },
+  "actions": {
+    "Alice": "choice_1",
+    "Bob": "choice_1"
+  },
+  "original_rewards": {
+    "Alice": -1,
+    "Bob": -1
+  },
+  "team_total": -2,
+  "success": false,
+  "final_contract": null,
+  "final_rewards": {
+    "Alice": -1,
+    "Bob": -1
+  },
+  "transfers": [],
+  "conservation_error": 0,
+  "payoff_gap": 0,
+  "shapley_mae_success_only": null,
+  "pre_rounds": 0,
+  "post_rounds": 0,
+  "negotiation_rounds_total": 0,
+  "elapsed_seconds_this_execution": 27.171999999991385,
+  "api_calls": 2,
+  "successful_api_calls": 2,
+  "prompt_tokens": 382,
+  "completion_tokens": 584,
+  "estimated_cost_cny": 0.005436,
+  "budget_committed_cny": 0.035491999999999996,
+  "unknown_usage_attempts": 0,
+  "actual_billed_cost_cny": null
+}

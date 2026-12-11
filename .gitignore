@@ -1,0 +1,26 @@
+# Local environments, credentials and preserved upstream history
+.venv/
+.conda/
+.local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local withdrawn drafts and generated release bundles
+archive/
+dist/
+
+# Interpreter / editor / OS files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+*.lock
+
+# Reviewed experiment JSON, JSONL, CSV and figures are intentionally tracked.

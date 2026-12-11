@@ -1,0 +1,28 @@
+{
+  "id": "01a22bb43dce8e0065a7ac73fe05de89",
+  "object": "chat.completion",
+  "created": 1796029562,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "To maximize my own reward, I need to analyze the payoff matrix and the negotiation history:\n\n1. If both choose choice_1: I get -1\n2. If I choose choice_1 and Bob chooses choice_2: I get 10\n3. If I choose choice_2 and Bob chooses choice_1: I get -1\n4. If both choose choice_2: I get -1\n\nFrom the negotiation history, Bob seems insistent on the contract where I choose choice_2 and he chooses choice_1 (with transfers), but no agreement was reached. \n\nSince no agreement was accepted, and considering Bob's persistent attempts to get me to choose choice_2, it's likely he will choose choice_1 (to potentially get 10 if I choose choice_2). \n\nTherefore, my best move is to choose choice_1:\n- If Bob chooses choice_1 as he said in his proposals, I get -1 (same as if I chose choice_2)\n- But if Bob actually chooses choice_2 (hoping I'll choose choice_2), I get 10\n- The risk of getting -1 is worth the potential gain of 10\n\n<s>choice_1</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 989,
+    "completion_tokens": 253,
+    "total_tokens": 1242,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 989
+  },
+  "system_fingerprint": ""
+}

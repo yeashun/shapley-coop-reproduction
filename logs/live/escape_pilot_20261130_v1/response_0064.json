@@ -1,0 +1,28 @@
+{
+  "id": "01a22baf92ce305ba6bab4f62d320bee",
+  "object": "chat.completion",
+  "created": 1796029256,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_1\",\n      \"Bob\": \"choice_2\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 20,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This gives me -1 + 2 = 1, which is better than the default -1, and gives you 10 - 2 = 8, which is better than any other outcome for you. A fair distribution based on our actual contributions to the team total of 9.\"\n}\n```"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1569,
+    "completion_tokens": 134,
+    "total_tokens": 1703,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1569
+  },
+  "system_fingerprint": ""
+}

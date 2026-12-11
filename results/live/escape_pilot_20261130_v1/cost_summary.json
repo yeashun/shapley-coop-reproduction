@@ -1,0 +1,10 @@
+{
+  "api_calls": 97,
+  "successful_api_calls": 96,
+  "prompt_tokens": 115662,
+  "completion_tokens": 23404,
+  "estimated_cost_cny": 0.4185560000000002,
+  "budget_committed_cny": 2.4970440000000003,
+  "unknown_usage_attempts": 1,
+  "actual_billed_cost_cny": null
+}

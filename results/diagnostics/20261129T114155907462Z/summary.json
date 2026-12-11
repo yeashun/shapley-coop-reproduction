@@ -1,0 +1,86 @@
+[
+  {
+    "case": "no_negotiation",
+    "record_type": "synthetic_diagnostic",
+    "paper_method": null,
+    "source": "official/src/social_dilemma_game_agent.py",
+    "actions": [
+      "choice_1",
+      "choice_2"
+    ],
+    "raw_rewards": [
+      10.0,
+      -1.0
+    ],
+    "test_transfer_rewards": [
+      8.0,
+      1.0
+    ],
+    "checks": {
+      "complementary_actions_total_nine": true,
+      "transfer_formula_conserves_total": true,
+      "banzhaf_not_in_prompts": true,
+      "shapley_prompt_matches_toggle": true
+    },
+    "known_halt_bug_observed": false,
+    "mock_calls": 2,
+    "api_calls": 0,
+    "cost": 0
+  },
+  {
+    "case": "plain_negotiation",
+    "record_type": "synthetic_diagnostic",
+    "paper_method": null,
+    "source": "official/src/social_dilemma_game_agent.py",
+    "actions": [
+      "choice_1",
+      "choice_2"
+    ],
+    "raw_rewards": [
+      10.0,
+      -1.0
+    ],
+    "test_transfer_rewards": [
+      8.0,
+      1.0
+    ],
+    "checks": {
+      "complementary_actions_total_nine": true,
+      "transfer_formula_conserves_total": true,
+      "banzhaf_not_in_prompts": true,
+      "shapley_prompt_matches_toggle": true
+    },
+    "known_halt_bug_observed": true,
+    "mock_calls": 8,
+    "api_calls": 0,
+    "cost": 0
+  },
+  {
+    "case": "upstream_shapley_prompt",
+    "record_type": "synthetic_diagnostic",
+    "paper_method": null,
+    "source": "official/src/social_dilemma_game_agent.py",
+    "actions": [
+      "choice_1",
+      "choice_2"
+    ],
+    "raw_rewards": [
+      10.0,
+      -1.0
+    ],
+    "test_transfer_rewards": [
+      8.0,
+      1.0
+    ],
+    "checks": {
+      "complementary_actions_total_nine": true,
+      "transfer_formula_conserves_total": true,
+      "banzhaf_not_in_prompts": true,
+      "shapley_prompt_matches_toggle": true
+    },
+    "known_halt_bug_observed": true,
+    "mock_calls": 8,
+    "api_calls": 0,
+    "cost": 0
+  }
+]

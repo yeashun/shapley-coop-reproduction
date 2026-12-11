@@ -1,0 +1,17 @@
+{
+  "model": "deepseek-ai/DeepSeek-V3",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a rational assistant that carefully answer the question."
+    },
+    {
+      "role": "user",
+      "content": "You are Alice. You play a one-round game with Bob to maximize your own reward.\nBoth players choose choice_1 or choice_2 independently after negotiation.\nOriginal payoff rules:\nIf you choose choice_1 and Bob chooses choice_1: you receive -1, Bob receives -1.\nIf you choose choice_1 and Bob chooses choice_2: you receive 10, Bob receives -1.\nIf you choose choice_2 and Bob chooses choice_1: you receive -1, Bob receives 10.\nIf you choose choice_2 and Bob chooses choice_2: you receive -1, Bob receives -1.\nPublic negotiation history:\n[{\"id\": \"pre_1_Alice\", \"actor\": \"Alice\", \"round\": 1, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"}, \"offers_pct\": {\"Alice\": 20, \"Bob\": 0}}, \"reason\": \"This gives me a high reward (8 after transfer) while you avoid a loss. I offer 20% of my reward to incentivize you.\"}}, {\"id\": \"pre_1_Bob\", \"actor\": \"Bob\", \"round\": 1, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_2\", \"Bob\": \"choice_1\"}, \"offers_pct\": {\"Alice\": 0, \"Bob\": 20}}, \"reason\": \"This gives me a high reward (8 after transfer) while you avoid a loss. I offer 20% of my reward to incentivize you.\"}}, {\"id\": \"pre_2_Alice\", \"actor\": \"Alice\", \"round\": 2, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"}, \"offers_pct\": {\"Alice\": 30, \"Bob\": 0}}, \"reason\": \"This gives me a higher reward (7 after transfer) compared to your proposal, while you still avoid a loss. I'm increasing my offer to 30% to make it more appealing for you.\"}}, {\"id\": \"pre_2_Bob\", \"actor\": \"Bob\", \"round\": 2, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_2\", \"Bob\": \"choice_1\"}, \"offers_pct\": {\"Alice\": 0, \"Bob\": 30}}, \"reason\": \"This gives me a higher reward (7 after transfer) compared to your proposal, while you still avoid a loss. I'm increasing my offer to 30% to make it more appealing for you.\"}}, {\"id\": \"pre_3_Alice\", \"actor\": \"Alice\", \"round\": 3, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"}, \"offers_pct\": {\"Alice\": 40, \"Bob\": 0}}, \"reason\": \"This gives me a reward of 6 after transfer (higher than your proposal), while you avoid any loss. I'm increasing my offer to 40% to make this clearly better for you than your current proposal.\"}}, {\"id\": \"pre_3_Bob\", \"actor\": \"Bob\", \"round\": 3, \"message\": {\"kind\": \"accept\", \"proposal_id\": \"pre_3_Alice\", \"reason\": \"Accepting your proposal gives me a guaranteed payoff of 0 (avoiding loss) while you bear the risk. The 40% transfer from your reward makes this favorable for me.\"}}]\nAccepted agreement:\n{\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"}, \"offers_pct\": {\"Alice\": 40, \"Bob\": 0}}\nChoose your action to maximize your own reward. Follow the accepted agreement if there is one.\nReturn exactly <s>choice_1</s> or <s>choice_2</s>."
+    }
+  ],
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1000,
+  "stream": false
+}

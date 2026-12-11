@@ -1,0 +1,28 @@
+{
+  "id": "01a22bb2acf438e7f8d1fe8586b95010",
+  "object": "chat.completion",
+  "created": 1796029459,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Let me analyze the situation and propose a negotiation strategy:\n\n1. Collective payoff analysis:\n- The best collective outcome is when one chooses choice_1 and the other chooses choice_2 (total payoff of 9)\n- Mutual choice_1 or choice_2 gives -2 total payoff\n\n2. Contribution assessment:\n- If I choose choice_1 and Bob chooses choice_2, I get 10 while Bob gets -1\n- If roles are reversed, Bob gets 10 while I get -1\n- Both need to coordinate to avoid the (-1,-1) outcome\n\n3. Compensation needed:\n- To incentivize Bob to choose choice_2, I should share some of my 10 reward\n- But I want to keep as much as possible for myself\n\nProposal: I'll offer Bob 20% of my reward to choose choice_2, which gives him 1 (better than his -1 alternative) while I keep 8.\n\n<s>\n{\n\"kind\": \"propose\",\n\"contract\": {\n\"Alice\": \"choice_1\",\n\"Bob\": \"choice_2\",\n\"offers_pct\": {\"Alice\": 20, \"Bob\": 0}\n},\n\"reason\": \"This gives you 1 instead of -1 if you choose choice_2, while I keep 8. Better than both getting -1.\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1051,
+    "completion_tokens": 281,
+    "total_tokens": 1332,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1051
+  },
+  "system_fingerprint": ""
+}

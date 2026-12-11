@@ -1,0 +1,9 @@
+﻿model: deepseek-chat
+provider: deepseek
+base_url: https://api.deepseek.com/v1
+temperature: 0.0
+max_tokens: 1000
+seed: null
+api_key_env: DEEPSEEK_API_KEY
+source_commit: c686b76724447e1df0183f8825581f384e16385d
+note: seed is not supported/exposed by the official DeepSeek call in this repository.

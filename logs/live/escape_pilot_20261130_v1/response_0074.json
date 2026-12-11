@@ -1,0 +1,28 @@
+{
+  "id": "01a22bb0ecdebfbc96557e6c29ccb003",
+  "object": "chat.completion",
+  "created": 1796029345,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "<s>choice_2</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 880,
+    "completion_tokens": 8,
+    "total_tokens": 888,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 880
+  },
+  "system_fingerprint": ""
+}

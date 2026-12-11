@@ -1,0 +1,28 @@
+{
+  "id": "01a22bafb4247fd33c631590e50139fd",
+  "object": "chat.completion",
+  "created": 1796029265,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "To maximize my own reward, I need to analyze the payoff matrix:\n\n1. If I choose **choice_1**:\n   - If Bob chooses **choice_1**, I get -1.\n   - If Bob chooses **choice_2**, I get 10.\n2. If I choose **choice_2**:\n   - If Bob chooses **choice_1**, I get -1.\n   - If Bob chooses **choice_2**, I get -1.\n\nThe best outcome for me is when I choose **choice_1** and Bob chooses **choice_2**, giving me a reward of 10. The worst case for me when choosing **choice_1** is -1, which is the same as the worst case for **choice_2**. However, **choice_1** has the potential for a higher reward (10 vs. -1).\n\nSince there is no agreement in place and no negotiation history, I will choose the option that gives me the highest possible reward, even if it relies on Bob's choice. \n\nThus, I choose:\n<s>choice_1</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 191,
+    "completion_tokens": 226,
+    "total_tokens": 417,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 191
+  },
+  "system_fingerprint": ""
+}

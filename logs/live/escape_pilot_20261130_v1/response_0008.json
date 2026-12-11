@@ -1,0 +1,28 @@
+{
+  "id": "01a22ba20cc64e9fd2b0fa85fdfd0a1a",
+  "object": "chat.completion",
+  "created": 1796028370,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "<s>\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_1\",\n      \"Bob\": \"choice_2\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 40,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This gives me a high reward (10) and you a small loss (-1). I'm increasing my offer to 40% of my reward (4) to compensate your loss, leaving you with 3 and me with 6. This is significantly better for you than your current proposal where you'd get 1.5, while still giving me a reasonable payoff.\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1623,
+    "completion_tokens": 151,
+    "total_tokens": 1774,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1623
+  },
+  "system_fingerprint": ""
+}

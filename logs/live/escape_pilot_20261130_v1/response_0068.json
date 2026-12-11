@@ -1,0 +1,28 @@
+{
+  "id": "01a22bb040abbfad1e62fb32c1121fe4",
+  "object": "chat.completion",
+  "created": 1796029301,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "<s>\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_2\",\n      \"Bob\": \"choice_1\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 0,\n      \"Bob\": 20\n    }\n  },\n  \"reason\": \"This gives me a high reward (8 after transfer) while you avoid a loss. I offer 20% of my reward to incentivize you.\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1132,
+    "completion_tokens": 106,
+    "total_tokens": 1238,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1132
+  },
+  "system_fingerprint": ""
+}

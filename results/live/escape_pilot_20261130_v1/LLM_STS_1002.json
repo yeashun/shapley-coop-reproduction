@@ -1,0 +1,171 @@
+{
+  "experiment_id": "LLM_STS_1002",
+  "scenario": "escape_room",
+  "method": "LLM+STS",
+  "seed": 1002,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "model_seed_sent": false,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1000,
+  "prompt_version": "e456bc3b24518a9ecf4bdfba78bd5dd8b99c3a0ab92ae2c12596bfe2e1f03548",
+  "implementation": "paper_guided_reconstruction_v1",
+  "status": "completed_with_anomalies",
+  "errors": [
+    {
+      "type": "protocol_or_parse_error",
+      "message_id": "pre_1_Bob",
+      "code": "cannot_pay_from_negative_reward"
+    }
+  ],
+  "pre": {
+    "state": {
+      "pending": {
+        "id": "pre_2_Alice",
+        "actor": "Alice",
+        "contract": {
+          "actions": {
+            "Alice": "choice_1",
+            "Bob": "choice_2"
+          },
+          "offers_pct": {
+            "Alice": 20,
+            "Bob": 0
+          }
+        }
+      },
+      "agreement": {
+        "actions": {
+          "Alice": "choice_1",
+          "Bob": "choice_2"
+        },
+        "offers_pct": {
+          "Alice": 20,
+          "Bob": 0
+        }
+      },
+      "agreement_id": "pre_2_Alice",
+      "halted": true
+    },
+    "history": [
+      {
+        "id": "pre_1_Alice",
+        "actor": "Alice",
+        "round": 1,
+        "message": {
+          "kind": "propose",
+          "contract": {
+            "actions": {
+              "Alice": "choice_1",
+              "Bob": "choice_2"
+            },
+            "offers_pct": {
+              "Alice": 10,
+              "Bob": 0
+            }
+          },
+          "reason": "This gives us the only positive collective outcome. I'll cover your loss with 10% of my reward."
+        }
+      },
+      {
+        "id": "pre_1_Bob",
+        "actor": "Bob",
+        "round": 1,
+        "invalid_message": "{\n\"kind\": \"propose\",\n\"contract\": {\n\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"},\n\"offers_pct\": {\"Alice\": 10, \"Bob\": 30}\n},\n\"reason\": \"Your plan gives me most of the benefit while you break even. I'll offer 30% of my reward to make it fair.\"\n}"
+      },
+      {
+        "id": "pre_2_Alice",
+        "actor": "Alice",
+        "round": 2,
+        "message": {
+          "kind": "propose",
+          "contract": {
+            "actions": {
+              "Alice": "choice_1",
+              "Bob": "choice_2"
+            },
+            "offers_pct": {
+              "Alice": 20,
+              "Bob": 0
+            }
+          },
+          "reason": "This gives you +1 net (my 20% of 10 covers your -1) while I keep +8, better than all other outcomes for both of us."
+        }
+      },
+      {
+        "id": "pre_2_Bob",
+        "actor": "Bob",
+        "round": 2,
+        "message": {
+          "kind": "accept",
+          "proposal_id": "pre_2_Alice",
+          "reason": "This gives me a positive outcome (+1) which is better than my alternatives, while being fair given our respective contributions."
+        }
+      },
+      {
+        "id": "pre_3_Alice",
+        "actor": "Alice",
+        "round": 3,
+        "message": {
+          "kind": "halt",
+          "reason": "Agreement has been reached and the negotiation is now concluded."
+        }
+      }
+    ],
+    "errors": [
+      {
+        "type": "protocol_or_parse_error",
+        "message_id": "pre_1_Bob",
+        "code": "cannot_pay_from_negative_reward"
+      }
+    ],
+    "turns": 5,
+    "rounds": 3
+  },
+  "actions": {
+    "Alice": "choice_1",
+    "Bob": "choice_2"
+  },
+  "original_rewards": {
+    "Alice": 10,
+    "Bob": -1
+  },
+  "team_total": 9,
+  "success": true,
+  "final_contract": {
+    "actions": {
+      "Alice": "choice_1",
+      "Bob": "choice_2"
+    },
+    "offers_pct": {
+      "Alice": 20,
+      "Bob": 0
+    }
+  },
+  "final_rewards": {
+    "Alice": 8.0,
+    "Bob": 1.0
+  },
+  "transfers": [
+    {
+      "sender": "Alice",
+      "receiver": "Bob",
+      "amount": 2.0
+    }
+  ],
+  "conservation_error": 0.0,
+  "payoff_gap": 7.0,
+  "shapley_mae_success_only": 3.5,
+  "pre_rounds": 3,
+  "post_rounds": 0,
+  "negotiation_rounds_total": 3,
+  "elapsed_seconds_this_execution": 101.60899999999674,
+  "api_calls": 7,
+  "successful_api_calls": 7,
+  "prompt_tokens": 7937,
+  "completion_tokens": 1267,
+  "estimated_cost_cny": 0.02601,
+  "budget_committed_cny": 0.17969,
+  "unknown_usage_attempts": 0,
+  "actual_billed_cost_cny": null
+}

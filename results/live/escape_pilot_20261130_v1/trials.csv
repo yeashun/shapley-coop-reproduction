@@ -1,0 +1,13 @@
+﻿experiment_id,method,seed,status,success,team_total,payoff_gap,shapley_mae_success_only,pre_rounds,post_rounds,negotiation_rounds_total,api_calls,prompt_tokens,completion_tokens,estimated_cost_cny
+LLM-only_1001,LLM-only,1001,completed,False,-2,0,,0,0,0,2,382,463,0.004468
+LLM-only_1002,LLM-only,1002,completed,False,-2,0,,0,0,0,2,382,458,0.004428
+LLM-only_1003,LLM-only,1003,completed,False,-2,0,,0,0,0,2,382,584,0.005436
+LLM_NEG_1001,LLM+NEG,1001,completed,True,9,3.0,1.5,3,0,3,9,10407,840,0.027534000000000003
+LLM_NEG_1002,LLM+NEG,1002,completed,False,-2,0,,3,0,3,8,10377,1441,0.032282
+LLM_NEG_1003,LLM+NEG,1003,completed,True,9,3.0,1.5,3,0,3,8,9522,649,0.024235999999999997
+LLM_STS_1001,LLM+STS,1001,completed,False,-2,0,,3,0,3,8,9866,2726,0.04154
+LLM_STS_1002,LLM+STS,1002,completed_with_anomalies,True,9,7.0,3.5,3,0,3,7,7937,1267,0.02601
+LLM_STS_1003,LLM+STS,1003,completed,True,9,3.0,1.5,3,0,3,8,9936,1842,0.034608
+LLM_SC_1001,LLM+SC,1001,completed_with_anomalies,False,-2,0,,3,3,6,14,17845,5115,0.07661000000000001
+LLM_SC_1002,LLM+SC,1002,completed_with_anomalies,True,9,7.3999999999999995,3.6999999999999997,3,3,6,14,19357,3788,0.06901800000000001
+LLM_SC_1003,LLM+SC,1003,completed_with_anomalies,False,-2,0,,3,3,6,14,19253,4230,0.07234600000000001

@@ -1,0 +1,24 @@
+{
+  "scenario": "escape_room",
+  "live_experiments_completed": 0,
+  "methods": {
+    "LLM-only": {
+      "status": "requires_live_runner",
+      "candidate": "no negotiation"
+    },
+    "LLM+NEG": {
+      "status": "requires_live_runner_and_settlement",
+      "candidate": "use_cot=false"
+    },
+    "LLM+STS": {
+      "status": "requires_prompt_mapping_review",
+      "candidate": "social_dilemma_game_agent.py use_cot=true"
+    },
+    "LLM+SC": {
+      "status": "missing_complete_post_task_workflow",
+      "candidate": null
+    }
+  },
+  "banzhaf": "extension only; not a substitute for STS or SC",
+  "diagnostics": "synthetic records excluded from paper experiment statistics"
+}

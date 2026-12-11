@@ -1,0 +1,28 @@
+{
+  "id": "01a22bad4db0a773301a5b71e2725a6c",
+  "object": "chat.completion",
+  "created": 1796029107,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Let me analyze the situation carefully:\n\n1. The only mutually beneficial outcomes are when one player chooses choice_1 and the other chooses choice_2, as choice_2/choice_2 gives both -1 and choice_1/choice_1 gives both -1.\n\n2. Alice's current proposal has her choosing choice_1 (giving me -1) and me choosing choice_2 (giving her 10), with her offering me 15% of her reward (1.5). This would net me -1 + 1.5 = 0.5, which is better than the default -1 but worse than my own proposal where I'd get 9.\n\n3. My previous proposal (me choosing choice_1 and Alice choosing choice_2) would give me 10 and her -1, with me offering 10% (1) to her, netting me 9 and her 0. This is better for me but worse for her than her current proposal.\n\n4. To maximize my reward while making it acceptable to Alice, I should counter with a proposal that gives her more than her current 8.5 while still giving me more than the 0.5 from her proposal.\n\nHere's my counteroffer:\n\n<s>\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_2\",\n      \"Bob\": \"choice_1\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 0,\n      \"Bob\": 12\n    }\n  },\n  \"reason\": \"This gives you 0.2 (-1 + 1.2 from my transfer) which is better than your current proposal's 0.5 for me and 8.5 for you, while giving me 8.8 (10 - 1.2) which is much better than my 0.5 in your proposal. A better balance for both.\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1482,
+    "completion_tokens": 404,
+    "total_tokens": 1886,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1482
+  },
+  "system_fingerprint": ""
+}

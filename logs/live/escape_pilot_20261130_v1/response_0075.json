@@ -1,0 +1,28 @@
+{
+  "id": "01a22bb0ff58471087eb5f647f0b6db8",
+  "object": "chat.completion",
+  "created": 1796029350,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Let me analyze the game and propose a negotiation strategy:\n\n1. Collective payoff analysis:\n- The best collective outcome is when one player chooses choice_1 and the other chooses choice_2 (total payoff of 9)\n- Mutual choice_1 or choice_2 gives -2 total payoff\n- So cooperation is clearly beneficial\n\n2. Contribution assessment:\n- If I choose choice_1 and Bob chooses choice_2, I get 10 and Bob gets -1\n- If roles are reversed, Bob gets 10 and I get -1\n- The player choosing choice_2 is making a sacrifice (-1 vs potential 10)\n- So the choice_2 player needs compensation\n\n3. Compensation proposal:\n- To incentivize Bob to choose choice_2, I need to share some of my reward\n- A fair split would be giving Bob enough to make his net payoff positive\n- If I give Bob 20% of my 10 reward (2 points), he gets -1 + 2 = 1 (better than -1)\n- I keep 8 (better than -1 from other options)\n\nHere's my proposal:\n\n<s>\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_1\",\n      \"Bob\": \"choice_2\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 20,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This gives us the highest collective payoff. I'll share 20% of my reward to make sure you benefit from cooperating.\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1051,
+    "completion_tokens": 333,
+    "total_tokens": 1384,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1051
+  },
+  "system_fingerprint": ""
+}

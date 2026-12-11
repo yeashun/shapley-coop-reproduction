@@ -1,0 +1,287 @@
+[
+  {
+    "level": 1,
+    "source": "https://papers.nips.cc/paper_files/paper/2025/file/80164880902980257ef58412322fc374-Paper-Conference.pdf",
+    "table": "Table 4",
+    "transcribed_damage_heal_taunt": [
+      [
+        [
+          474,
+          511,
+          667
+        ],
+        [
+          183,
+          0,
+          0
+        ],
+        [
+          900,
+          600,
+          300
+        ]
+      ],
+      [
+        [
+          652,
+          630,
+          392
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          600,
+          300,
+          600
+        ]
+      ],
+      [
+        [
+          560,
+          472,
+          493
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          600,
+          300,
+          300
+        ]
+      ],
+      [
+        [
+          368,
+          491,
+          500
+        ],
+        [
+          764,
+          0,
+          0
+        ],
+        [
+          0,
+          300,
+          300
+        ]
+      ]
+    ],
+    "candidate_formula": "mean_over_episodes((damage+healing+taunt)/team_total_contribution)*100",
+    "reconstructed_percent": [
+      29.524794974555675,
+      26.09226547779868,
+      22.162244423338223,
+      22.220695124307415
+    ],
+    "published_expected_percent": [
+      29.52,
+      26.09,
+      22.16,
+      22.22
+    ],
+    "difference_percentage_points": [
+      0.0047949745556756795,
+      0.0022654777986801378,
+      0.00224442333822239,
+      0.0006951243074162505
+    ],
+    "exact_shapley_claim": false
+  },
+  {
+    "level": 2,
+    "source": "https://papers.nips.cc/paper_files/paper/2025/file/80164880902980257ef58412322fc374-Paper-Conference.pdf",
+    "table": "Table 5",
+    "transcribed_damage_heal_taunt": [
+      [
+        [
+          595,
+          374,
+          449
+        ],
+        [
+          0,
+          500,
+          349
+        ],
+        [
+          900,
+          600,
+          600
+        ]
+      ],
+      [
+        [
+          569,
+          770,
+          774
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          600,
+          600,
+          600
+        ]
+      ],
+      [
+        [
+          846,
+          605,
+          624
+        ],
+        [
+          324,
+          0,
+          157
+        ],
+        [
+          300,
+          600,
+          600
+        ]
+      ],
+      [
+        [
+          515,
+          781,
+          756
+        ],
+        [
+          0,
+          0,
+          199
+        ],
+        [
+          300,
+          300,
+          300
+        ]
+      ]
+    ],
+    "candidate_formula": "mean_over_episodes((damage+healing+taunt)/team_total_contribution)*100",
+    "reconstructed_percent": [
+      28.263886012954515,
+      25.24446375903131,
+      26.24283055100555,
+      20.24881967700863
+    ],
+    "published_expected_percent": [
+      28.26,
+      25.24,
+      24.06,
+      22.43
+    ],
+    "difference_percentage_points": [
+      0.003886012954513518,
+      0.004463759031310133,
+      2.1828305510055515,
+      -2.18118032299137
+    ],
+    "exact_shapley_claim": false
+  },
+  {
+    "level": 3,
+    "source": "https://papers.nips.cc/paper_files/paper/2025/file/80164880902980257ef58412322fc374-Paper-Conference.pdf",
+    "table": "Table 6",
+    "transcribed_damage_heal_taunt": [
+      [
+        [
+          996,
+          773,
+          738
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          600,
+          900,
+          900
+        ]
+      ],
+      [
+        [
+          648,
+          715,
+          865
+        ],
+        [
+          346,
+          0,
+          0
+        ],
+        [
+          600,
+          600,
+          600
+        ]
+      ],
+      [
+        [
+          714,
+          648,
+          811
+        ],
+        [
+          0,
+          161,
+          0
+        ],
+        [
+          600,
+          600,
+          600
+        ]
+      ],
+      [
+        [
+          800,
+          788,
+          683
+        ],
+        [
+          0,
+          339,
+          356
+        ],
+        [
+          600,
+          300,
+          300
+        ]
+      ]
+    ],
+    "candidate_formula": "mean_over_episodes((damage+healing+taunt)/team_total_contribution)*100",
+    "reconstructed_percent": [
+      27.914710083036045,
+      24.86917589997546,
+      23.518795823512136,
+      23.69731819347636
+    ],
+    "published_expected_percent": [
+      27.89,
+      24.87,
+      23.52,
+      23.7
+    ],
+    "difference_percentage_points": [
+      0.024710083036044495,
+      -0.0008241000245412522,
+      -0.0012041764878638617,
+      -0.002681806523639807
+    ],
+    "exact_shapley_claim": false
+  }
+]

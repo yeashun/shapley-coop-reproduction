@@ -1,0 +1,28 @@
+{
+  "id": "01a22bae5e62b437bdb264af393b6ecf",
+  "object": "chat.completion",
+  "created": 1796029177,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_1\",\n      \"Bob\": \"choice_2\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 18,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This maintains our agreed-upon actions and transfer percentage, which gives you 0.8 (better than your default -1) and me 8.2. It's the most balanced outcome we've negotiated.\"\n}\n```"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1403,
+    "completion_tokens": 118,
+    "total_tokens": 1521,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1403
+  },
+  "system_fingerprint": ""
+}

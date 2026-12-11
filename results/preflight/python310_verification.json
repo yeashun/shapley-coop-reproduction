@@ -1,0 +1,7 @@
+{
+  "python": "3.10.22",
+  "executable": "D:\\\u78141\\Shapley-Coop \u8bba\u6587\u590d\u73b0\\.conda\\shapley-coop\\python.exe",
+  "test_exit_code": 0,
+  "tests_output": "test_fair_target_is_transfer_only (test_escape_matrix.EscapeRoomMatrixTest) ... ok\ntest_success_payoff_is_nine (test_escape_matrix.EscapeRoomMatrixTest) ... ok\ntest_prompt_selection_and_offline_accounting (test_escape_matrix.OfflineDiagnosticsTest) ... ok\ntest_transfer_conservation_for_all_actions_and_boundary_offers (test_escape_matrix.OfflineDiagnosticsTest) ... ok\ntest_budget_checked_before_network (test_pilot.ApiAccountingTests) ... ok\ntest_cache_resume_avoids_second_charge (test_pilot.ApiAccountingTests) ... ok\ntest_malformed_and_negative_payer_rejected (test_pilot.PilotProtocolTests) ... ok\ntest_method_prompt_separation_no_target_leak (test_pilot.PilotProtocolTests) ... ok\ntest_no_transfer_without_agreement_or_with_breach (test_pilot.PilotProtocolTests) ... ok\ntest_only_explicit_opposite_acceptance_binds (test_pilot.PilotProtocolTests) ... ok\ntest_replacement_settles_once_and_conserves (test_pilot.PilotProtocolTests) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.095s\n\nOK\n",
+  "compile_errors": []
+}

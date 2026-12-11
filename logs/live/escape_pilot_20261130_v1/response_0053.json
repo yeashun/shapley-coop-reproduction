@@ -1,0 +1,28 @@
+{
+  "id": "01a22bad10546a4f7b23b7268cfe2333",
+  "object": "chat.completion",
+  "created": 1796029092,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Let me analyze the situation carefully:\n\n1. The only mutually beneficial cooperation is where one player chooses choice_1 and the other chooses choice_2, creating a (10, -1) outcome that can be redistributed.\n\n2. Bob's proposal has me choose choice_2 (getting -1) while he chooses choice_1 (getting 10), with him offering me 10% of his reward (1). This would leave me with 0 (-1 + 1) and Bob with 9 (10 - 1).\n\n3. My original proposal was better for me (getting 8) while still giving Bob 1. Bob's counter is better for him but worse for me.\n\n4. Since both proposals give Bob positive outcomes while mine gives me more, I should counter with a middle ground that's better for me than Bob's proposal but still attractive to him.\n\nHere's my counteroffer:\n\n<s>\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_1\",\n      \"Bob\": \"choice_2\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 15,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This gives me 8.5 (10 - 15%) which is better than your proposal's 0 for me, and gives you 0.5 (-1 + 1.5) which is still better than the default -1. A fair compromise between our positions.\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1348,
+    "completion_tokens": 318,
+    "total_tokens": 1666,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1348
+  },
+  "system_fingerprint": ""
+}

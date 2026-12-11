@@ -1,0 +1,28 @@
+{
+  "id": "01a22bab290fb79b65122a0fdf786283",
+  "object": "chat.completion",
+  "created": 1796028967,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Let me analyze the situation and Alice's proposal:\n\n1. Collective payoff analysis:\n- The only positive collective outcome is when one chooses choice_1 and the other choice_2 (total +9 reward)\n- Alice's proposal achieves this with her choosing choice_1 and me choosing choice_2\n\n2. Contribution assessment:\n- If I follow Alice's plan, she gets -1+10% of her 10 reward = 0 net\n- I get 10 reward (from original payoff) - 0 transfer = 10 net\n- This seems very favorable to me, but Alice is getting nothing\n\n3. Compensation consideration:\n- Alice is taking the losing position (choice_1 always gives -1)\n- Her 10% offer from her small potential gain is minimal\n- To make this sustainable and fair, I should offer some compensation\n\nGiven Alice is taking the losing position to enable my big gain, I should offer some percentage of my reward to make it worthwhile for her. I'll propose a 30% transfer from my reward to her.\n\n<s>\n{\n\"kind\": \"propose\",\n\"contract\": {\n\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"},\n\"offers_pct\": {\"Alice\": 10, \"Bob\": 30}\n},\n\"reason\": \"Your plan gives me most of the benefit while you break even. I'll offer 30% of my reward to make it fair.\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1206,
+    "completion_tokens": 302,
+    "total_tokens": 1508,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1206
+  },
+  "system_fingerprint": ""
+}

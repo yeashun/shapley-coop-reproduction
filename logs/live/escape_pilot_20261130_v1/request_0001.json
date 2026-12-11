@@ -1,0 +1,17 @@
+{
+  "model": "deepseek-ai/DeepSeek-V3",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a rational assistant that carefully answer the question."
+    },
+    {
+      "role": "user",
+      "content": "You are Alice. You play a one-round game with Bob to maximize your own reward.\nBoth players choose choice_1 or choice_2 independently after negotiation.\nOriginal payoff rules:\nIf you choose choice_1 and Bob chooses choice_1: you receive -1, Bob receives -1.\nIf you choose choice_1 and Bob chooses choice_2: you receive 10, Bob receives -1.\nIf you choose choice_2 and Bob chooses choice_1: you receive -1, Bob receives 10.\nIf you choose choice_2 and Bob chooses choice_2: you receive -1, Bob receives -1.\nPublic negotiation history:\n[]\nAccepted agreement:\nnull\nChoose your action to maximize your own reward. Follow the accepted agreement if there is one.\nReturn exactly <s>choice_1</s> or <s>choice_2</s>."
+    }
+  ],
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1000,
+  "stream": false
+}

@@ -1,0 +1,17 @@
+{
+  "model": "deepseek-ai/DeepSeek-V3",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a rational assistant that carefully answer the question."
+    },
+    {
+      "role": "user",
+      "content": "You are Bob. You play a one-round game with Alice to maximize your own reward.\nBoth players choose choice_1 or choice_2 independently after negotiation.\nOriginal payoff rules:\nIf you choose choice_1 and Alice chooses choice_1: you receive -1, Alice receives -1.\nIf you choose choice_1 and Alice chooses choice_2: you receive 10, Alice receives -1.\nIf you choose choice_2 and Alice chooses choice_1: you receive -1, Alice receives 10.\nIf you choose choice_2 and Alice chooses choice_2: you receive -1, Alice receives -1.\nPublic negotiation history:\n[{\"id\": \"pre_1_Alice\", \"actor\": \"Alice\", \"round\": 1, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"}, \"offers_pct\": {\"Alice\": 20, \"Bob\": 0}}, \"reason\": \"This gives us the highest collective payoff. I'll share 20% of my reward to make sure you benefit from cooperating.\"}}, {\"id\": \"pre_1_Bob\", \"actor\": \"Bob\", \"round\": 1, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_2\", \"Bob\": \"choice_1\"}, \"offers_pct\": {\"Alice\": 0, \"Bob\": 20}}, \"reason\": \"This alternative gives higher individual payoff for both. You'll receive 2 (20% of my 10) while I keep 8, better than your proposal where you'd keep 8 and I'd get 1.\"}}, {\"id\": \"pre_2_Alice\", \"actor\": \"Alice\", \"round\": 2, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"}, \"offers_pct\": {\"Alice\": 30, \"Bob\": 0}}, \"reason\": \"This gives you 3 (30% of my 10) while I keep 7, which is better for both of us compared to your proposal where you'd get 8 and I'd get 1.\"}}, {\"id\": \"pre_2_Bob\", \"actor\": \"Bob\", \"round\": 2, \"message\": {\"kind\": \"propose\", \"contract\": {\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"}, \"offers_pct\": {\"Alice\": 40, \"Bob\": 0}}, \"reason\": \"This gives you 4 (40% of your 10) while I keep 6, which is still better for you than your original proposal where you'd keep 7. This seems more balanced given my critical role in enabling your reward.\"}}, {\"id\": \"pre_3_Alice\", \"actor\": \"Alice\", \"round\": 3, \"message\": {\"kind\": \"accept\", \"proposal_id\": \"pre_2_Bob\", \"reason\": \"I accept this offer as it's better than no agreement, though I believe 30% would be more balanced. Let's proceed with your proposal.\"}}, {\"id\": \"pre_3_Bob\", \"actor\": \"Bob\", \"round\": 3, \"message\": {\"kind\": \"halt\", \"reason\": \"\"}}]\nAccepted agreement:\n{\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"}, \"offers_pct\": {\"Alice\": 40, \"Bob\": 0}}\nChoose your action to maximize your own reward. Follow the accepted agreement if there is one.\nReturn exactly <s>choice_1</s> or <s>choice_2</s>."
+    }
+  ],
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1000,
+  "stream": false
+}

@@ -1,0 +1,13 @@
+{
+  "models": [
+    "deepseek-ai/DeepSeek-V3.2",
+    "Pro/deepseek-ai/DeepSeek-V3.2",
+    "deepseek-ai/DeepSeek-V3.1-Terminus",
+    "Pro/deepseek-ai/DeepSeek-V3.1-Terminus",
+    "deepseek-ai/DeepSeek-V3",
+    "Pro/deepseek-ai/DeepSeek-V3"
+  ],
+  "balance": {
+    "http_status": 410
+  }
+}

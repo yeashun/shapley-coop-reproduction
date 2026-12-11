@@ -1,0 +1,28 @@
+{
+  "id": "01a22bae903b508a5afb5a084cf82fb9",
+  "object": "chat.completion",
+  "created": 1796029190,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_1\",\n      \"Bob\": \"choice_2\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 20,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This gives me 8 (10 - 20%) and you 1 (-1 + 2), which is better than the default -1 for both. A fair split of the collective outcome.\"\n}\n``` \n\n**Private reasoning:**  \n1. **Collective outcome:** The actual play (Alice: choice_1, Bob: choice_2) yielded a team total of 9 (Alice: +10, Bob: -1).  \n2. **Marginal contributions:**  \n   - Without Alice, Bob would choose choice_1 (best solo payoff = -1). Team total = -1. Alice’s marginal contribution = 9 - (-1) = 10.  \n   - Without Bob, Alice would choose choice_2 (best solo payoff = -1). Team total = -1. Bob’s marginal contribution = 9 - (-1) = 10.  \n3. **Shapley values:** Equal contributions (10 each) suggest a 50-50 split of the 9 surplus (4.5 each). However, Alice’s original reward is +10, and Bob’s is -1. A 20% transfer from Alice (2) to Bob results in net payoffs of 8 for Alice and 1 for Bob, which approximates fairness while respecting the original payoff structure.  \n4. **Negotiation stance:** Alice’s last offer (18%) was close, but 20% aligns better with Shapley fairness. This is a counteroffer to improve my position slightly while still offering Alice a significant gain over the default."
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1437,
+    "completion_tokens": 398,
+    "total_tokens": 1835,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1437
+  },
+  "system_fingerprint": ""
+}

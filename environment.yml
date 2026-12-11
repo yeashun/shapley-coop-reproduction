@@ -1,0 +1,15 @@
+name: shapley-coop-repro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - openai
+      - anthropic
+      - tqdm
+      - numpy
+      - python-dotenv
+      - matplotlib
+# Validated local Python 3.10 environment: .conda/shapley-coop.
+# Exact win-64 snapshots: configs/conda-win64-explicit.txt and configs/requirements-py310-lock.txt.

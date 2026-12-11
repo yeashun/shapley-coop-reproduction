@@ -1,0 +1,28 @@
+{
+  "id": "01a22bb4b2cd997599c92b5df0707089",
+  "object": "chat.completion",
+  "created": 1796029592,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"Alice\": \"choice_1\",\n    \"Bob\": \"choice_2\",\n    \"offers_pct\": {\n      \"Alice\": 30,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This gives you 3 (from my transfer) which is better than both getting -1, while I keep 7. This is a fair split of the total gain from cooperation (10 - (-2) = 12), where you get 4 of the gain and I get 8.\"\n}\n```"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1428,
+    "completion_tokens": 128,
+    "total_tokens": 1556,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1428
+  },
+  "system_fingerprint": ""
+}

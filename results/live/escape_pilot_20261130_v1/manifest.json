@@ -1,0 +1,40 @@
+{
+  "config": {
+    "scenario": "escape_room",
+    "implementation": "paper_guided_reconstruction_v1",
+    "provider": "siliconflow",
+    "base_url": "https://api.siliconflow.cn/v1",
+    "model": "deepseek-ai/DeepSeek-V3",
+    "provider_documented_version": "DeepSeek-V3-0324",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1000,
+    "seeds": [
+      1001,
+      1002,
+      1003
+    ],
+    "methods": [
+      "LLM-only",
+      "LLM+NEG",
+      "LLM+STS",
+      "LLM+SC"
+    ],
+    "pre_rounds": 3,
+    "post_rounds": 3,
+    "first_speaker": "Alice",
+    "timeout_seconds": 120,
+    "retry_attempts": 3,
+    "minimum_request_interval_seconds": 2,
+    "budget_cny": 20.0,
+    "price_cny_per_million_input": 2.0,
+    "price_cny_per_million_output": 8.0,
+    "price_cny_per_million_cached_input": 0.2,
+    "price_source": "https://www.siliconflow.cn/models/deepseek-ai%2FDeepSeek-V3",
+    "price_checked_date": "2026-11-30",
+    "upstream_commit": "c686b76724447e1df0183f8825581f384e16385d"
+  },
+  "protocol_hash": "e456bc3b24518a9ecf4bdfba78bd5dd8b99c3a0ab92ae2c12596bfe2e1f03548",
+  "python": "3.10.22",
+  "runner_hash": "6e833d1d14f6c89a1e6e844b83c39556db55c367b70053e727f37d62ef803b06"
+}

@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-11-29T11:41:57.708809+00:00",
+  "python": "3.12.4",
+  "python_310": false,
+  "conda_on_path": false,
+  "packages": {
+    "openai": "3.59.0",
+    "anthropic": "2.14.0",
+    "tqdm": "4.70.1",
+    "numpy": null,
+    "python-dotenv": "1.2.4"
+  },
+  "api_key_present_in_process": false,
+  "network_call_made": false,
+  "authentication_verified": false,
+  "requested_model_in_upstream": "deepseek-chat",
+  "actual_model_version": null,
+  "status": "offline_inventory_only"
+}

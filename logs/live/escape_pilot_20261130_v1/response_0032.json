@@ -1,0 +1,28 @@
+{
+  "id": "01a22ba8b2d5278b4838a0b57ebe206b",
+  "object": "chat.completion",
+  "created": 1796028806,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_1\",\n      \"Bob\": \"choice_2\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 30,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This offer gives you a net of 3 (30% of my 10) while I keep 7, which is better for both of us than the mutual loss scenario. It aligns with Shapley values where my marginal contribution is higher when I choose choice_1 and you choose choice_2.\"\n}\n```"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1378,
+    "completion_tokens": 137,
+    "total_tokens": 1515,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1378
+  },
+  "system_fingerprint": ""
+}

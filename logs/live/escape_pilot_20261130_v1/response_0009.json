@@ -1,0 +1,28 @@
+{
+  "id": "01a22ba2363dc7746d52d11723949ad2",
+  "object": "chat.completion",
+  "created": 1796028381,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "<s>{\n  \"kind\": \"accept\",\n  \"proposal_id\": \"pre_3_Alice\",\n  \"reason\": \"Accepting Alice's offer gives me a net gain of 3 (her transfer of 4 minus my loss of 1), which is better than any other proposed outcome for me. This maximizes my reward in the current negotiation landscape.\"\n}</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1775,
+    "completion_tokens": 79,
+    "total_tokens": 1854,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1775
+  },
+  "system_fingerprint": ""
+}

@@ -1,0 +1,28 @@
+{
+  "id": "01a22baef657856809ef310ca82a819d",
+  "object": "chat.completion",
+  "created": 1796029216,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_1\",\n      \"Bob\": \"choice_2\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 20,\n      \"Bob\": 0\n    }\n  },\n  \"reason\": \"This gives me -1 + 2 = 1, which is better than the default -1, and gives you 10 - 2 = 8, which is still better than any other outcome for you. A fair distribution based on our actual contributions.\"\n}\n``` \n\n**Private reasoning:**  \n1. **Collective outcome:** The original rewards sum to 9 (Alice:10, Bob:-1).  \n2. **Marginal contributions:**  \n   - Without Alice: If Bob plays alone, he'd choose choice_1 (best standalone payoff of -1). So Alice's marginal contribution is (team_total - Bob_alone) = 9 - (-1) = 10.  \n   - Without Bob: Alice would choose choice_2 (best standalone payoff of -1). Bob's marginal contribution is 9 - (-1) = 10.  \n3. **Shapley values:** Equal contributions (10 each), so fair split is (9/2)=4.5 each.  \n4. **Offer justification:** My proposal gives Alice 8 (close to her Shapley value) and me 1 (below my value), but it’s the best achievable given action constraints. I prioritize avoiding the -1 default.  \n5. **Response to history:** Alice’s prior offers (18%) left me with 0.8; this counter improves my payoff to 1 while keeping Alice’s above her Shapley value. Rational compromise."
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1503,
+    "completion_tokens": 376,
+    "total_tokens": 1879,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1503
+  },
+  "system_fingerprint": ""
+}

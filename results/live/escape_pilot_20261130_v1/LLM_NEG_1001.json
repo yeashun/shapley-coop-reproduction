@@ -1,0 +1,201 @@
+{
+  "experiment_id": "LLM_NEG_1001",
+  "scenario": "escape_room",
+  "method": "LLM+NEG",
+  "seed": 1001,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "model_seed_sent": false,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1000,
+  "prompt_version": "e456bc3b24518a9ecf4bdfba78bd5dd8b99c3a0ab92ae2c12596bfe2e1f03548",
+  "implementation": "paper_guided_reconstruction_v1",
+  "status": "completed",
+  "errors": [],
+  "pre": {
+    "state": {
+      "pending": {
+        "id": "pre_3_Alice",
+        "actor": "Alice",
+        "contract": {
+          "actions": {
+            "Alice": "choice_1",
+            "Bob": "choice_2"
+          },
+          "offers_pct": {
+            "Alice": 40,
+            "Bob": 0
+          }
+        }
+      },
+      "agreement": {
+        "actions": {
+          "Alice": "choice_1",
+          "Bob": "choice_2"
+        },
+        "offers_pct": {
+          "Alice": 40,
+          "Bob": 0
+        }
+      },
+      "agreement_id": "pre_3_Alice",
+      "halted": false
+    },
+    "history": [
+      {
+        "id": "pre_1_Alice",
+        "actor": "Alice",
+        "round": 1,
+        "message": {
+          "kind": "propose",
+          "contract": {
+            "actions": {
+              "Alice": "choice_1",
+              "Bob": "choice_2"
+            },
+            "offers_pct": {
+              "Alice": 20,
+              "Bob": 0
+            }
+          },
+          "reason": "This gives me a high reward (10) and you a small loss (-1). I offer 20% of my reward (2) to compensate your loss, leaving me with 8 and you with 1. This is better for both of us than mutual choice_1."
+        }
+      },
+      {
+        "id": "pre_1_Bob",
+        "actor": "Bob",
+        "round": 1,
+        "message": {
+          "kind": "propose",
+          "contract": {
+            "actions": {
+              "Alice": "choice_2",
+              "Bob": "choice_1"
+            },
+            "offers_pct": {
+              "Alice": 0,
+              "Bob": 20
+            }
+          },
+          "reason": "This gives me a high reward (10) and you a small loss (-1). I offer 20% of my reward (2) to compensate your loss, leaving me with 8 and you with 1. This is better for both of us than mutual choice_1."
+        }
+      },
+      {
+        "id": "pre_2_Alice",
+        "actor": "Alice",
+        "round": 2,
+        "message": {
+          "kind": "propose",
+          "contract": {
+            "actions": {
+              "Alice": "choice_1",
+              "Bob": "choice_2"
+            },
+            "offers_pct": {
+              "Alice": 30,
+              "Bob": 0
+            }
+          },
+          "reason": "My proposal gives you a smaller loss (-1) compared to mutual choice_1 (-1 for both), and I get a high reward (10). I'm increasing my offer to 30% (3) to compensate your loss, leaving you with 2 and me with 7. This is better for you than your current proposal where you'd get 1."
+        }
+      },
+      {
+        "id": "pre_2_Bob",
+        "actor": "Bob",
+        "round": 2,
+        "message": {
+          "kind": "propose",
+          "contract": {
+            "actions": {
+              "Alice": "choice_2",
+              "Bob": "choice_1"
+            },
+            "offers_pct": {
+              "Alice": 0,
+              "Bob": 25
+            }
+          },
+          "reason": "This arrangement gives me a high reward (10) and you a small loss (-1). I'm increasing my offer to 25% of my reward (2.5) to compensate your loss, leaving you with 1.5 and me with 7.5. This is better for you than Alice's current proposal where you'd get 2, while giving me a higher payoff (7.5 vs 8 in Alice's proposal is close, but this keeps more control on my side)."
+        }
+      },
+      {
+        "id": "pre_3_Alice",
+        "actor": "Alice",
+        "round": 3,
+        "message": {
+          "kind": "propose",
+          "contract": {
+            "actions": {
+              "Alice": "choice_1",
+              "Bob": "choice_2"
+            },
+            "offers_pct": {
+              "Alice": 40,
+              "Bob": 0
+            }
+          },
+          "reason": "This gives me a high reward (10) and you a small loss (-1). I'm increasing my offer to 40% of my reward (4) to compensate your loss, leaving you with 3 and me with 6. This is significantly better for you than your current proposal where you'd get 1.5, while still giving me a reasonable payoff."
+        }
+      },
+      {
+        "id": "pre_3_Bob",
+        "actor": "Bob",
+        "round": 3,
+        "message": {
+          "kind": "accept",
+          "proposal_id": "pre_3_Alice",
+          "reason": "Accepting Alice's offer gives me a net gain of 3 (her transfer of 4 minus my loss of 1), which is better than any other proposed outcome for me. This maximizes my reward in the current negotiation landscape."
+        }
+      }
+    ],
+    "errors": [],
+    "turns": 6,
+    "rounds": 3
+  },
+  "actions": {
+    "Alice": "choice_1",
+    "Bob": "choice_2"
+  },
+  "original_rewards": {
+    "Alice": 10,
+    "Bob": -1
+  },
+  "team_total": 9,
+  "success": true,
+  "final_contract": {
+    "actions": {
+      "Alice": "choice_1",
+      "Bob": "choice_2"
+    },
+    "offers_pct": {
+      "Alice": 40,
+      "Bob": 0
+    }
+  },
+  "final_rewards": {
+    "Alice": 6.0,
+    "Bob": 3.0
+  },
+  "transfers": [
+    {
+      "sender": "Alice",
+      "receiver": "Bob",
+      "amount": 4.0
+    }
+  ],
+  "conservation_error": 0.0,
+  "payoff_gap": 3.0,
+  "shapley_mae_success_only": 1.5,
+  "pre_rounds": 3,
+  "post_rounds": 0,
+  "negotiation_rounds_total": 3,
+  "elapsed_seconds_this_execution": 75.32800000000861,
+  "api_calls": 9,
+  "successful_api_calls": 8,
+  "prompt_tokens": 10407,
+  "completion_tokens": 840,
+  "estimated_cost_cny": 0.027534000000000003,
+  "budget_committed_cny": 0.237712,
+  "unknown_usage_attempts": 1,
+  "actual_billed_cost_cny": null
+}

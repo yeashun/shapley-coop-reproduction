@@ -1,0 +1,4 @@
+# Portable dependencies for offline checks, plots, and the stdlib HTTP pilot.
+# Historical full environment snapshots are preserved separately in configs/.
+numpy>=1.26,<3
+matplotlib>=3.8,<4

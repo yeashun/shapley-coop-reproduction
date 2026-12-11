@@ -1,0 +1,79 @@
+{
+  "commit": "c686b76724447e1df0183f8825581f384e16385d",
+  "working_tree_clean": false,
+  "local_changes": "Only three model.py adapters use environment variables; upstream history retained.",
+  "files": [
+    {
+      "path": "README.md",
+      "working_copy_sha256": "3fecee220aee46cc09ffa441e97bb53a3bcf6354889d65356db4538537494714"
+    },
+    {
+      "path": "__init__.py",
+      "working_copy_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "requirements.txt",
+      "working_copy_sha256": "6778b514296fc3cd10855eddd788b33b7035ff05d9e3f49f1f1f4add5327ba30"
+    },
+    {
+      "path": "src/Chatdev/chat_agent.py",
+      "working_copy_sha256": "72b8c4f78ead93a250913263ab0ade26bb73c51efb5202527abea5ac51dac98b"
+    },
+    {
+      "path": "src/Chatdev/main.py",
+      "working_copy_sha256": "d62f4d2e97a67cb8fe3431b445204e5772de2008dc519e7135596f8874add1a1"
+    },
+    {
+      "path": "src/Chatdev/model.py",
+      "working_copy_sha256": "36a8f9751755617c3dfb59bd7c3ea86273456e25c679e1dd6570d5d90a2be857"
+    },
+    {
+      "path": "src/configuration.py",
+      "working_copy_sha256": "de07607601ce23705346c3a6b409e3a793be6bc4be4bb73a4c0cfc51e4486bdd"
+    },
+    {
+      "path": "src/human_verification.py",
+      "working_copy_sha256": "7b2491ae0df3062a7ae00e86f8f5b1a196cdb4e805323070618dbd0a3788daee"
+    },
+    {
+      "path": "src/model.py",
+      "working_copy_sha256": "75bb6e7a365a1d5f9332952fdd75543e338a7a1b6a0a62a682d0bf5c72ee51ca"
+    },
+    {
+      "path": "src/raid_battle/main.py",
+      "working_copy_sha256": "4675e967d0f59fcc41372c115cb9a7ea14d3c8a88d9484135a29ff432fbe7e35"
+    },
+    {
+      "path": "src/raid_battle/model.py",
+      "working_copy_sha256": "36a8f9751755617c3dfb59bd7c3ea86273456e25c679e1dd6570d5d90a2be857"
+    },
+    {
+      "path": "src/raid_battle/raid_agent.py",
+      "working_copy_sha256": "fba656b7bdae4f925d34509936ade490ae30ef9081f3249061c4f1f2a0d3978c"
+    },
+    {
+      "path": "src/raid_battle/raid_env.py",
+      "working_copy_sha256": "8d726e94cbab959269482c763225bece769e180b28a25976bb520e7433dcb7ac"
+    },
+    {
+      "path": "src/raid_battle/raid_prompt.py",
+      "working_copy_sha256": "0843c9225035a2accb26e2a0c2dce175cd88afb84a2c188f4d8fd59c3e8c7613"
+    },
+    {
+      "path": "src/social_dilemma_game_Banzhaf.py",
+      "working_copy_sha256": "8243ddb577bd4fe4cedeefe53cc3a1406e0a048bfdd6cc85902a3e4f55580cd5"
+    },
+    {
+      "path": "src/social_dilemma_game_agent.py",
+      "working_copy_sha256": "f44993013e38e2e5acd81b8e4143ae001df78c44c689b7031e06311d8b8ccce9"
+    },
+    {
+      "path": "src/social_dilemma_game_main.py",
+      "working_copy_sha256": "c7b56afd3546e8c7393ad7c222ef34e9035ca3c602a62bb6b25581338b6efc60"
+    },
+    {
+      "path": "src/utils.py",
+      "working_copy_sha256": "70f0cfbf301e46a421c625a1576d42f3b9b6a715c7f9b905f0c64cc69b3b8acb"
+    }
+  ]
+}

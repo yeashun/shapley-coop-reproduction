@@ -1,0 +1,28 @@
+{
+  "id": "01a22ba2bec366f51b472aa865ee11eb",
+  "object": "chat.completion",
+  "created": 1796028415,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Let me analyze the situation carefully:\n\n1. Original payoffs show that the only mutually beneficial outcome is when one player chooses choice_1 and the other chooses choice_2 (giving one +10 and the other -1). The other combinations lead to both getting -1.\n\n2. Alice's current proposal has her choosing choice_1 (getting -1+20% of my +10 = +1) and me choosing choice_2 (getting -1). This gives her +1 and me -1, which is worse for me than the (-1,-1) default.\n\n3. To make this fair, I should counter with a proposal where:\n- I choose choice_1 (getting +10)\n- Alice chooses choice_2 (getting -1)\n- I offer her a percentage that makes this better for her than the default (-1)\n\n4. Calculating: If I offer Alice 20% of my +10 (= +2), she would get -1+2 = +1, which is better than her default -1. I would get +10-2 = +8, which is much better than my default -1.\n\nHere's my counter-proposal:\n\n<s>\n{\n  \"kind\": \"propose\",\n  \"contract\": {\n    \"actions\": {\n      \"Alice\": \"choice_2\",\n      \"Bob\": \"choice_1\"\n    },\n    \"offers_pct\": {\n      \"Alice\": 0,\n      \"Bob\": 20\n    }\n  },\n  \"reason\": \"This gives you +1 (after my transfer) and me +8, which is better for both of us than the default (-1,-1) outcome\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1212,
+    "completion_tokens": 347,
+    "total_tokens": 1559,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1212
+  },
+  "system_fingerprint": ""
+}

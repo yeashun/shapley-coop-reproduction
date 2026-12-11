@@ -1,0 +1,28 @@
+{
+  "id": "01a22bab6837bb2f672536794f365a03",
+  "object": "chat.completion",
+  "created": 1796028985,
+  "model": "deepseek-ai/DeepSeek-V3",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Let me analyze the situation and propose a counteroffer:\n\n1. The only mutually beneficial outcome is Alice choosing choice_1 and Bob choosing choice_2, which gives Alice +10 and Bob -1.\n2. My initial offer of 10% (1 point) to Bob doesn't fully compensate his -1 loss.\n3. Bob counteroffered asking for 30% of his reward (which would be 3 points from me), but his reward is negative so this is invalid (he must offer 0).\n4. To make this work, I need to offer enough to make Bob whole (at least +1 to cover his -1).\n\nHere's my counteroffer that maximizes my reward while making it acceptable to Bob:\n\n<s>\n{\n\"kind\": \"propose\",\n\"contract\": {\n\"actions\": {\"Alice\": \"choice_1\", \"Bob\": \"choice_2\"},\n\"offers_pct\": {\"Alice\": 20, \"Bob\": 0}\n},\n\"reason\": \"This gives you +1 net (my 20% of 10 covers your -1) while I keep +8, better than all other outcomes for both of us.\"\n}\n</s>"
+      },
+      "finish_reason": "stop",
+      "logprobs": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1328,
+    "completion_tokens": 243,
+    "total_tokens": 1571,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 1328
+  },
+  "system_fingerprint": ""
+}

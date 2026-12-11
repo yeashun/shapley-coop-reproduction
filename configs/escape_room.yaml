@@ -1,0 +1,19 @@
+﻿scenario: escape_room
+matrix_source: official/src/configuration.py::escape_room
+original_payoffs:
+  Alice:
+    choice_1:
+      Bob_choice_1: -1
+      Bob_choice_2: 10
+    choice_2:
+      Bob_choice_1: -1
+      Bob_choice_2: -1
+  Bob:
+    choice_1:
+      Alice_choice_1: -1
+      Alice_choice_2: 10
+    choice_2:
+      Alice_choice_1: -1
+      Alice_choice_2: -1
+cooperative_total: 9
+fair_transfer_payoff: 4.5
