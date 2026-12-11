@@ -2,7 +2,7 @@
 
 ## 环境
 
-推荐 Python 3.10。本批真实实验使用 3.10.22；根目录 [requirements.txt](../requirements.txt) 提供跨机器安装所需的最小依赖。离线测试与实际 HTTP 客户端使用标准库，绘图使用 NumPy/Matplotlib。
+推荐 Python 3.10。本批真实实验使用 3.10.22；根目录 [requirements.txt](../requirements.txt) 提供跨机器安装所需的最小依赖。独立协议和 HTTP 客户端使用标准库；导入上游代码的离线诊断还需要 tqdm，绘图使用 NumPy/Matplotlib。
 
 ```bash
 python -m venv .venv
